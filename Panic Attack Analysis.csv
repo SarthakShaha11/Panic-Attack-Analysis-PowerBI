@@ -1,0 +1,301 @@
+﻿Record_ID,Patient_ID,Age,Gender,Panic_Attack_Occurred,Attack_Frequency,Duration_Minutes,Severity,Trigger,Symptoms,Stress_Level,Sleep_Hours,Caffeine_Intake,Exercise_Level,Medication,Record_Date
+REC0001,P0001,58,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,6.7,None,Moderate,Not Reported,2025-02-14
+REC0002,P0002,45,Female,Yes,Weekly,39,Moderate,Social Situation,Chest Tightness; Nausea; Rapid Heartbeat; Shortness of Breath; Dizziness,Low,7.7,Low,Low,No,2025-06-24
+REC0003,P0003,27,Male,Yes,Weekly,7,Mild,Crowded Place,Nausea; Rapid Heartbeat,High,5.5,None,Moderate,No,2025-10-10
+REC0004,P0004,58,Non-binary,Yes,Occasional,10,Mild,Other,Nausea; Sweating,Medium,7.3,None,Low,Not Reported,2025-08-21
+REC0005,P0005,41,Male,Yes,Weekly,15,Moderate,Caffeine,Dizziness; Trembling; Sweating; Rapid Heartbeat,Medium,7.1,None,Moderate,Yes,2025-04-28
+REC0006,P0006,38,Prefer not to say,Yes,Weekly,18,Moderate,Caffeine,Sweating; Feeling of Fear; Shortness of Breath; Trembling; Nausea,Medium,7.8,Low,High,No,2025-10-27
+REC0007,P0007,55,Prefer not to say,Yes,Occasional,45,Mild,Other,Shortness of Breath; Dizziness; Nausea; Chest Tightness; Trembling,Medium,7.5,High,Low,No,2025-09-28
+REC0008,P0008,53,Female,Yes,First reported,26,Mild,Sleep Deprivation,Sweating; Dizziness; Rapid Heartbeat; Feeling of Fear; Shortness of Breath,High,5.8,None,Moderate,Yes,2025-09-17
+REC0009,P0009,58,Non-binary,Yes,First reported,38,Severe,Crowded Place,Feeling of Fear; Rapid Heartbeat; Nausea; Sweating,High,4.9,Moderate,High,Yes,2025-06-07
+REC0010,P0010,21,Male,Yes,Occasional,39,Mild,Social Situation,Sweating; Feeling of Fear; Chest Tightness; Trembling; Dizziness,High,5.8,None,Low,Not Reported,2025-04-19
+REC0011,P0011,64,Male,Yes,First reported,19,Mild,Sleep Deprivation,Dizziness; Chest Tightness,High,4.2,Moderate,Moderate,Yes,2025-04-23
+REC0012,P0012,22,Female,Yes,Occasional,36,Mild,Crowded Place,Feeling of Fear; Shortness of Breath; Dizziness,Low,8.0,None,High,Yes,2025-07-28
+REC0013,P0013,24,Female,No,None reported,0,Not Applicable,None reported,None reported,High,5.0,None,Moderate,Yes,2025-02-20
+REC0014,P0014,43,Non-binary,Yes,Occasional,32,Moderate,Sleep Deprivation,Dizziness; Nausea; Rapid Heartbeat; Feeling of Fear; Trembling,High,6.9,None,Low,Not Reported,2025-01-26
+REC0015,P0015,52,Female,Yes,Occasional,8,Severe,Caffeine,Nausea; Sweating,High,8.1,Low,Moderate,No,2025-08-21
+REC0016,P0016,45,Prefer not to say,Yes,Monthly,8,Moderate,Work/Study,Feeling of Fear; Chest Tightness,Low,5.7,Moderate,Low,Yes,2025-09-29
+REC0017,P0017,21,Female,No,None reported,0,Not Applicable,None reported,None reported,High,6.2,Low,Moderate,Yes,2025-10-19
+REC0018,P0018,55,Female,Yes,Occasional,21,Moderate,Unknown,Dizziness; Sweating; Feeling of Fear; Shortness of Breath,Medium,7.0,High,Moderate,Not Reported,2025-12-10
+REC0019,P0019,37,Prefer not to say,Yes,Occasional,39,Mild,Crowded Place,Sweating; Feeling of Fear; Rapid Heartbeat; Shortness of Breath,Medium,6.8,High,Moderate,No,2025-07-09
+REC0020,P0020,28,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,High,5.3,Moderate,Moderate,Not Reported,2025-12-01
+REC0021,P0021,18,Non-binary,Yes,Monthly,22,Moderate,Crowded Place,Trembling; Shortness of Breath; Feeling of Fear,High,7.9,Moderate,Low,No,2025-11-21
+REC0022,P0022,50,Prefer not to say,Yes,Monthly,5,Mild,Other,Chest Tightness; Shortness of Breath; Trembling,Medium,8.4,None,Low,Not Reported,2025-08-15
+REC0023,P0023,63,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,9.2,Low,Moderate,Not Reported,2025-10-26
+REC0024,P0024,27,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Low,8.8,Moderate,Moderate,No,2025-01-21
+REC0025,P0025,31,Male,No,None reported,0,Not Applicable,None reported,None reported,High,4.8,High,High,Yes,2025-05-02
+REC0026,P0026,29,Prefer not to say,Yes,Monthly,20,Moderate,Social Situation,Nausea; Feeling of Fear,Low,8.1,Moderate,High,No,2025-01-20
+REC0027,P0027,32,Male,No,None reported,0,Not Applicable,None reported,None reported,High,4.7,Low,Low,No,2025-07-24
+REC0028,P0028,35,Female,Yes,Monthly,39,Moderate,Work/Study,Chest Tightness; Shortness of Breath,High,6.1,Moderate,Moderate,No,2025-10-25
+REC0029,P0029,20,Female,Yes,Occasional,41,Moderate,Sleep Deprivation,Nausea; Rapid Heartbeat,Medium,5.5,High,Moderate,Not Reported,2025-09-24
+REC0030,P0030,61,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,8.7,None,High,No,2025-11-16
+REC0031,P0031,60,Female,No,None reported,0,Not Applicable,None reported,None reported,High,5.5,High,Moderate,Yes,2025-10-11
+REC0032,P0032,30,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,High,6.9,High,Moderate,Not Reported,2025-11-12
+REC0033,P0033,37,Prefer not to say,Yes,Weekly,33,Moderate,Unknown,Feeling of Fear; Nausea; Trembling,Medium,7.9,High,High,Not Reported,2025-03-28
+REC0034,P0034,23,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.8,Moderate,Low,Not Reported,2025-05-01
+REC0035,P0035,37,Male,No,None reported,0,Not Applicable,None reported,None reported,High,6.0,High,Moderate,No,2025-08-22
+REC0036,P0036,58,Male,Yes,First reported,5,Moderate,Other,Dizziness; Shortness of Breath; Trembling; Chest Tightness; Feeling of Fear,High,6.1,High,Moderate,Not Reported,2025-01-26
+REC0037,P0037,33,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.4,Moderate,High,Not Reported,2025-11-10
+REC0038,P0038,50,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,High,4.0,High,High,No,2025-09-01
+REC0039,P0039,34,Male,Yes,Occasional,23,Mild,Sleep Deprivation,Trembling; Chest Tightness; Rapid Heartbeat; Shortness of Breath,High,5.4,High,Moderate,Yes,2025-03-19
+REC0040,P0040,42,Male,Yes,Occasional,8,Moderate,Other,Nausea; Feeling of Fear; Chest Tightness; Rapid Heartbeat; Dizziness,High,8.0,None,Moderate,Yes,2025-09-02
+REC0041,P0041,40,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,7.7,High,Moderate,Yes,2025-11-05
+REC0042,P0042,49,Male,Yes,Occasional,30,Moderate,Other,Sweating; Chest Tightness; Nausea; Rapid Heartbeat; Dizziness,Medium,4.2,High,Low,Not Reported,2025-10-31
+REC0043,P0043,60,Female,Yes,Monthly,25,Mild,Other,Chest Tightness; Nausea; Dizziness; Sweating; Rapid Heartbeat,Low,4.4,Low,Low,Yes,2025-08-29
+REC0044,P0044,65,Female,Yes,First reported,7,Severe,Social Situation,Rapid Heartbeat; Chest Tightness; Shortness of Breath,High,6.9,Moderate,Low,Yes,2025-05-03
+REC0045,P0045,48,Female,Yes,Occasional,12,Moderate,Sleep Deprivation,Rapid Heartbeat; Sweating,Medium,7.2,Moderate,Low,Not Reported,2025-10-22
+REC0046,P0046,42,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,High,7.8,Low,Low,Yes,2025-11-18
+REC0047,P0047,24,Non-binary,Yes,Monthly,37,Moderate,Work/Study,Feeling of Fear; Rapid Heartbeat; Dizziness; Sweating; Trembling,High,5.3,None,Moderate,Yes,2025-12-29
+REC0048,P0048,45,Male,No,None reported,0,Not Applicable,None reported,None reported,High,5.4,Moderate,Moderate,No,2025-09-05
+REC0049,P0049,45,Non-binary,Yes,Weekly,44,Moderate,Sleep Deprivation,Feeling of Fear; Nausea,Medium,6.9,Moderate,High,Yes,2025-06-16
+REC0050,P0050,49,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,9.8,Moderate,Moderate,No,2025-12-26
+REC0051,P0051,53,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.1,High,Moderate,No,2025-12-20
+REC0052,P0052,59,Prefer not to say,Yes,Monthly,24,Moderate,Caffeine,Nausea; Trembling; Chest Tightness; Sweating,Medium,7.7,None,Low,Not Reported,2025-06-30
+REC0053,P0053,47,Non-binary,Yes,Occasional,16,Severe,Social Situation,Chest Tightness; Trembling; Feeling of Fear; Nausea; Sweating,Medium,7.1,Moderate,Low,Yes,2025-02-21
+REC0054,P0054,36,Male,Yes,Monthly,8,Mild,Unknown,Feeling of Fear; Rapid Heartbeat; Nausea,Medium,8.9,Moderate,Low,No,2025-10-21
+REC0055,P0055,48,Prefer not to say,Yes,First reported,41,Moderate,Social Situation,Chest Tightness; Rapid Heartbeat; Shortness of Breath,Medium,7.0,High,Low,Not Reported,2025-03-02
+REC0056,P0056,44,Male,Yes,Monthly,32,Severe,Crowded Place,Shortness of Breath; Nausea,High,6.2,High,Moderate,Not Reported,2025-04-17
+REC0057,P0057,31,Non-binary,Yes,Monthly,35,Moderate,Work/Study,Chest Tightness; Trembling; Sweating,High,6.2,None,Low,No,2025-12-26
+REC0058,P0058,22,Male,Yes,Occasional,22,Moderate,Work/Study,Sweating; Nausea,High,6.5,Low,Moderate,Not Reported,2025-06-07
+REC0059,P0059,65,Non-binary,Yes,First reported,10,Moderate,Caffeine,Chest Tightness; Rapid Heartbeat; Nausea; Shortness of Breath,Medium,5.7,High,High,Not Reported,2025-12-12
+REC0060,P0060,55,Female,No,None reported,0,Not Applicable,None reported,None reported,High,6.0,Moderate,Moderate,No,2025-03-31
+REC0061,P0061,51,Prefer not to say,Yes,First reported,25,Moderate,Other,Trembling; Dizziness; Feeling of Fear,High,6.5,High,High,No,2025-09-11
+REC0062,P0062,60,Prefer not to say,Yes,First reported,30,Moderate,Unknown,Nausea; Rapid Heartbeat; Shortness of Breath; Chest Tightness; Sweating,High,7.4,None,Moderate,No,2025-11-15
+REC0063,P0063,58,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,High,6.3,Moderate,Moderate,Yes,2025-03-04
+REC0064,P0064,58,Male,Yes,Weekly,12,Mild,Work/Study,Feeling of Fear; Trembling; Sweating,High,7.4,Moderate,Moderate,Not Reported,2025-09-18
+REC0065,P0065,35,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,High,6.8,Low,Moderate,Not Reported,2025-09-18
+REC0066,P0066,26,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.7,High,Moderate,Yes,2025-05-17
+REC0067,P0067,36,Non-binary,Yes,Weekly,39,Moderate,Caffeine,Dizziness; Trembling; Shortness of Breath; Chest Tightness,High,4.1,Low,Moderate,Yes,2025-07-16
+REC0068,P0068,44,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.9,High,Moderate,Not Reported,2025-07-17
+REC0069,P0069,59,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,8.3,Moderate,High,Yes,2025-08-14
+REC0070,P0070,51,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Low,7.2,Low,Moderate,Yes,2025-03-21
+REC0071,P0071,48,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.1,Moderate,High,No,2025-07-14
+REC0072,P0072,58,Prefer not to say,Yes,Occasional,23,Moderate,Unknown,Nausea; Rapid Heartbeat,High,4.0,None,Moderate,Not Reported,2025-11-21
+REC0073,P0073,24,Prefer not to say,Yes,Occasional,14,Moderate,Crowded Place,Sweating; Shortness of Breath; Nausea; Rapid Heartbeat; Dizziness,Low,6.7,Moderate,High,Not Reported,2025-11-14
+REC0074,P0074,33,Prefer not to say,Yes,Weekly,5,Moderate,Sleep Deprivation,Shortness of Breath; Dizziness; Sweating,High,6.1,Low,Low,No,2025-10-28
+REC0075,P0075,58,Prefer not to say,Yes,Monthly,27,Moderate,Unknown,Rapid Heartbeat; Nausea; Trembling; Dizziness,High,4.7,High,High,Yes,2025-05-21
+REC0076,P0076,54,Female,No,None reported,0,Not Applicable,None reported,None reported,High,6.1,High,High,Not Reported,2025-04-28
+REC0077,P0077,40,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.4,Low,Moderate,Yes,2025-11-27
+REC0078,P0078,37,Prefer not to say,Yes,Occasional,31,Mild,Social Situation,Trembling; Chest Tightness; Nausea,Low,5.5,Moderate,Moderate,Yes,2025-05-20
+REC0079,P0079,34,Prefer not to say,Yes,Weekly,19,Severe,Other,Shortness of Breath; Nausea; Dizziness; Rapid Heartbeat,High,5.1,None,Moderate,Not Reported,2025-05-16
+REC0080,P0080,25,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,9.3,Moderate,Moderate,Yes,2025-07-10
+REC0081,P0081,61,Male,Yes,Monthly,34,Mild,Unknown,Shortness of Breath; Feeling of Fear; Rapid Heartbeat; Trembling; Sweating,Medium,4.5,Moderate,High,Yes,2025-09-10
+REC0082,P0082,24,Male,Yes,Weekly,39,Severe,Crowded Place,Nausea; Trembling; Rapid Heartbeat,High,3.7,Low,Moderate,Not Reported,2025-09-08
+REC0083,P0083,44,Non-binary,Yes,Monthly,39,Moderate,Work/Study,Chest Tightness; Shortness of Breath; Rapid Heartbeat; Dizziness; Trembling,Low,5.8,Low,High,Yes,2025-12-06
+REC0084,P0084,59,Female,Yes,Occasional,9,Moderate,Crowded Place,Dizziness; Sweating; Shortness of Breath,Low,7.8,Moderate,Low,Yes,2025-11-02
+REC0085,P0085,35,Male,Yes,Monthly,20,Mild,Work/Study,Chest Tightness; Rapid Heartbeat; Shortness of Breath,High,3.5,None,Moderate,Not Reported,2025-08-04
+REC0086,P0086,25,Female,Yes,First reported,44,Moderate,Unknown,Feeling of Fear; Trembling; Rapid Heartbeat; Nausea,Medium,6.2,Moderate,Moderate,No,2025-09-03
+REC0087,P0087,45,Female,Yes,Monthly,44,Mild,Caffeine,Feeling of Fear; Chest Tightness; Nausea; Dizziness,Medium,7.2,None,Moderate,Not Reported,2025-02-20
+REC0088,P0088,25,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.5,Low,Moderate,No,2025-07-24
+REC0089,P0089,64,Female,Yes,First reported,10,Mild,Caffeine,Trembling; Nausea,Medium,6.4,Low,Moderate,Not Reported,2025-03-08
+REC0090,P0090,21,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,6.7,High,Moderate,Not Reported,2025-08-05
+REC0091,P0091,21,Non-binary,Yes,Monthly,27,Severe,Work/Study,Dizziness; Nausea; Feeling of Fear; Chest Tightness,Medium,5.8,Low,Low,Not Reported,2025-11-15
+REC0092,P0092,61,Female,Yes,Monthly,26,Severe,Work/Study,Sweating; Chest Tightness; Trembling,Medium,8.2,Moderate,Low,Yes,2025-07-25
+REC0093,P0093,27,Female,Yes,First reported,41,Moderate,Work/Study,Sweating; Nausea; Chest Tightness,Low,5.6,High,Moderate,Not Reported,2025-01-26
+REC0094,P0094,23,Non-binary,Yes,First reported,37,Mild,Sleep Deprivation,Shortness of Breath; Sweating; Trembling; Chest Tightness; Dizziness,Medium,6.6,High,Moderate,Not Reported,2025-09-27
+REC0095,P0095,37,Female,Yes,Monthly,21,Mild,Sleep Deprivation,Rapid Heartbeat; Dizziness,Low,7.2,Low,Moderate,Yes,2025-08-09
+REC0096,P0096,26,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.8,Low,Moderate,Yes,2025-07-01
+REC0097,P0097,43,Female,Yes,Monthly,31,Moderate,Work/Study,Rapid Heartbeat; Sweating; Shortness of Breath; Chest Tightness; Dizziness,Medium,6.3,Moderate,Moderate,No,2025-12-20
+REC0098,P0098,23,Prefer not to say,Yes,Monthly,24,Mild,Social Situation,Sweating; Rapid Heartbeat; Chest Tightness; Nausea,High,5.9,Low,Moderate,Not Reported,2025-09-29
+REC0099,P0099,30,Non-binary,Yes,Occasional,43,Mild,Other,Sweating; Nausea,Medium,8.6,Low,Low,No,2025-11-18
+REC0100,P0100,47,Prefer not to say,Yes,Weekly,9,Mild,Caffeine,Chest Tightness; Feeling of Fear; Rapid Heartbeat; Sweating,High,5.3,Moderate,High,Yes,2025-09-17
+REC0101,P0101,37,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,9.1,None,Moderate,Not Reported,2025-02-16
+REC0102,P0102,56,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.7,None,Moderate,Yes,2025-11-30
+REC0103,P0103,38,Prefer not to say,Yes,Occasional,7,Moderate,Unknown,Feeling of Fear; Chest Tightness; Nausea; Trembling; Shortness of Breath,Medium,8.2,Moderate,High,No,2025-07-06
+REC0104,P0104,36,Prefer not to say,Yes,First reported,26,Moderate,Sleep Deprivation,Nausea; Sweating,Medium,6.4,Moderate,Moderate,Not Reported,2025-05-10
+REC0105,P0105,60,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.2,Moderate,Moderate,No,2025-12-06
+REC0106,P0106,26,Female,Yes,First reported,38,Mild,Unknown,Trembling; Rapid Heartbeat; Sweating; Feeling of Fear; Shortness of Breath,Medium,6.4,High,Moderate,No,2025-04-20
+REC0107,P0107,49,Male,Yes,First reported,38,Moderate,Unknown,Sweating; Chest Tightness; Dizziness; Shortness of Breath,Low,7.1,None,Moderate,Yes,2025-03-25
+REC0108,P0108,62,Male,No,None reported,0,Not Applicable,None reported,None reported,High,6.2,None,Moderate,No,2025-05-02
+REC0109,P0109,57,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,6.0,Low,Moderate,Yes,2025-08-29
+REC0110,P0110,41,Prefer not to say,Yes,Occasional,15,Moderate,Other,Chest Tightness; Rapid Heartbeat; Trembling,Medium,5.9,Moderate,High,No,2025-09-04
+REC0111,P0111,53,Female,Yes,Weekly,14,Severe,Work/Study,Feeling of Fear; Sweating; Rapid Heartbeat,High,5.1,None,High,Yes,2025-08-01
+REC0112,P0112,43,Non-binary,Yes,Occasional,26,Severe,Social Situation,Chest Tightness; Nausea,Low,6.7,None,Moderate,Not Reported,2025-08-30
+REC0113,P0113,26,Prefer not to say,Yes,Weekly,43,Severe,Work/Study,Dizziness; Sweating; Rapid Heartbeat; Trembling,Medium,7.3,Moderate,Low,No,2025-05-03
+REC0114,P0114,58,Prefer not to say,Yes,Occasional,20,Moderate,Sleep Deprivation,Rapid Heartbeat; Chest Tightness; Sweating; Shortness of Breath; Dizziness,Low,6.8,High,Moderate,Not Reported,2025-04-06
+REC0115,P0115,60,Female,Yes,Monthly,28,Moderate,Unknown,Trembling; Nausea,Medium,4.7,None,Moderate,No,2025-02-04
+REC0116,P0116,33,Female,Yes,Weekly,16,Moderate,Unknown,Sweating; Nausea; Shortness of Breath; Rapid Heartbeat; Dizziness,High,8.3,Moderate,Low,No,2025-01-19
+REC0117,P0117,30,Female,No,None reported,0,Not Applicable,None reported,None reported,High,6.7,Moderate,Moderate,No,2025-10-06
+REC0118,P0118,34,Female,No,None reported,0,Not Applicable,None reported,None reported,High,5.1,Low,Low,Not Reported,2025-01-25
+REC0119,P0119,39,Non-binary,Yes,Weekly,36,Severe,Sleep Deprivation,Shortness of Breath; Trembling; Dizziness; Rapid Heartbeat,Low,5.0,High,High,Not Reported,2025-08-09
+REC0120,P0120,29,Non-binary,Yes,Occasional,32,Moderate,Unknown,Trembling; Dizziness; Rapid Heartbeat; Sweating; Nausea,Medium,8.8,None,Moderate,Not Reported,2025-05-21
+REC0121,P0121,21,Female,Yes,First reported,33,Moderate,Social Situation,Dizziness; Nausea,High,4.5,Low,High,No,2025-11-27
+REC0122,P0122,41,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,High,6.7,None,Moderate,No,2025-07-09
+REC0123,P0123,46,Female,Yes,Weekly,36,Moderate,Crowded Place,Chest Tightness; Nausea,Medium,5.5,Moderate,Low,Not Reported,2025-05-14
+REC0124,P0124,46,Male,No,None reported,0,Not Applicable,None reported,None reported,High,5.6,Moderate,Moderate,Yes,2025-04-13
+REC0125,P0125,26,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.9,None,High,Not Reported,2025-06-13
+REC0126,P0126,40,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.0,Moderate,High,Not Reported,2025-12-31
+REC0127,P0127,62,Male,Yes,Monthly,28,Moderate,Caffeine,Shortness of Breath; Rapid Heartbeat; Sweating,High,5.1,Low,High,Not Reported,2025-07-23
+REC0128,P0128,64,Prefer not to say,Yes,Weekly,9,Severe,Caffeine,Sweating; Nausea; Chest Tightness; Trembling,Medium,6.8,High,High,Yes,2025-04-04
+REC0129,P0129,45,Female,No,None reported,0,Not Applicable,None reported,None reported,High,4.7,Low,Moderate,Not Reported,2025-06-27
+REC0130,P0130,36,Female,Yes,Occasional,37,Moderate,Crowded Place,Sweating; Trembling; Chest Tightness,Medium,6.7,Moderate,Low,No,2025-11-06
+REC0131,P0131,54,Female,No,None reported,0,Not Applicable,None reported,None reported,High,6.2,Moderate,Moderate,Not Reported,2025-08-02
+REC0132,P0132,58,Female,Yes,Monthly,30,Mild,Caffeine,Rapid Heartbeat; Shortness of Breath,Medium,6.9,Moderate,Moderate,No,2025-08-14
+REC0133,P0133,48,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Low,5.9,Moderate,Moderate,Yes,2025-07-24
+REC0134,P0134,41,Female,Yes,Monthly,8,Mild,Caffeine,Dizziness; Nausea; Shortness of Breath; Sweating; Chest Tightness,Medium,6.1,High,Low,Yes,2025-04-08
+REC0135,P0135,49,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.7,High,Moderate,Not Reported,2025-04-21
+REC0136,P0136,40,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,7.1,High,Moderate,No,2025-12-11
+REC0137,P0137,36,Female,Yes,Occasional,41,Moderate,Sleep Deprivation,Shortness of Breath; Dizziness; Chest Tightness; Nausea,High,3.4,Moderate,High,No,2025-10-09
+REC0138,P0138,57,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,7.9,None,Moderate,Not Reported,2025-06-23
+REC0139,P0139,41,Male,No,None reported,0,Not Applicable,None reported,None reported,Low,5.3,None,Low,Not Reported,2025-08-31
+REC0140,P0140,47,Male,Yes,Monthly,44,Mild,Crowded Place,Feeling of Fear; Trembling; Chest Tightness; Sweating,Medium,6.7,Low,Moderate,Yes,2025-09-01
+REC0141,P0141,41,Non-binary,Yes,Occasional,42,Moderate,Unknown,Feeling of Fear; Shortness of Breath,High,7.5,None,Moderate,Not Reported,2025-09-26
+REC0142,P0142,64,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Low,6.6,Low,Low,Yes,2025-02-26
+REC0143,P0143,19,Prefer not to say,Yes,Occasional,8,Moderate,Crowded Place,Trembling; Feeling of Fear; Dizziness,Medium,8.0,High,Moderate,No,2025-09-27
+REC0144,P0144,38,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,8.4,Moderate,Moderate,Not Reported,2025-12-15
+REC0145,P0145,62,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.1,Moderate,Low,No,2025-06-02
+REC0146,P0146,63,Male,Yes,Monthly,22,Severe,Work/Study,Nausea; Feeling of Fear; Sweating; Shortness of Breath; Trembling,High,6.7,High,Moderate,No,2025-01-22
+REC0147,P0147,63,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.9,High,Low,Not Reported,2025-05-19
+REC0148,P0148,62,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Low,7.2,Low,Low,Yes,2025-09-29
+REC0149,P0149,58,Male,Yes,Weekly,15,Severe,Unknown,Feeling of Fear; Trembling; Shortness of Breath; Sweating; Chest Tightness,Low,5.0,None,Moderate,Not Reported,2025-05-27
+REC0150,P0150,21,Female,No,None reported,0,Not Applicable,None reported,None reported,High,6.9,Low,Moderate,Yes,2025-01-20
+REC0151,P0151,44,Male,No,None reported,0,Not Applicable,None reported,None reported,High,8.2,High,Low,Yes,2025-05-29
+REC0152,P0152,18,Non-binary,Yes,Weekly,39,Moderate,Social Situation,Chest Tightness; Shortness of Breath; Rapid Heartbeat; Sweating; Nausea,Medium,7.4,None,High,Not Reported,2025-08-23
+REC0153,P0153,34,Male,No,None reported,0,Not Applicable,None reported,None reported,Low,6.2,Low,Low,No,2025-07-27
+REC0154,P0154,50,Non-binary,Yes,First reported,20,Moderate,Sleep Deprivation,Dizziness; Feeling of Fear; Sweating; Trembling; Chest Tightness,Low,7.7,None,Low,Not Reported,2025-10-26
+REC0155,P0155,54,Female,Yes,First reported,24,Moderate,Unknown,Trembling; Chest Tightness; Shortness of Breath; Feeling of Fear,Medium,6.2,None,Moderate,No,2025-03-10
+REC0156,P0156,27,Prefer not to say,Yes,Occasional,39,Moderate,Other,Shortness of Breath; Chest Tightness; Dizziness,High,6.5,Moderate,Moderate,Not Reported,2025-09-28
+REC0157,P0157,41,Female,Yes,Weekly,38,Moderate,Work/Study,Feeling of Fear; Rapid Heartbeat; Chest Tightness,High,7.7,Low,Moderate,Yes,2025-08-17
+REC0158,P0158,47,Male,Yes,First reported,24,Moderate,Caffeine,Rapid Heartbeat; Trembling; Shortness of Breath; Chest Tightness,Medium,8.4,High,Moderate,Yes,2025-02-07
+REC0159,P0159,45,Non-binary,Yes,Occasional,16,Mild,Other,Trembling; Dizziness; Nausea; Feeling of Fear; Chest Tightness,High,5.4,None,High,Not Reported,2025-02-11
+REC0160,P0160,60,Male,No,None reported,0,Not Applicable,None reported,None reported,High,5.7,Moderate,Low,Not Reported,2025-07-21
+REC0161,P0161,26,Male,Yes,Occasional,19,Moderate,Caffeine,Sweating; Feeling of Fear; Shortness of Breath; Rapid Heartbeat,High,5.9,High,Moderate,Not Reported,2025-01-17
+REC0162,P0162,44,Female,Yes,Occasional,8,Moderate,Unknown,Nausea; Dizziness,Low,3.2,None,Low,Not Reported,2025-04-30
+REC0163,P0163,31,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,7.7,Moderate,Moderate,Yes,2025-06-14
+REC0164,P0164,37,Male,Yes,Occasional,42,Moderate,Unknown,Feeling of Fear; Rapid Heartbeat; Sweating; Dizziness; Trembling,High,5.8,Low,Moderate,No,2025-12-23
+REC0165,P0165,44,Male,Yes,First reported,34,Moderate,Crowded Place,Nausea; Chest Tightness; Feeling of Fear; Shortness of Breath; Dizziness,Medium,7.5,Low,High,No,2025-05-05
+REC0166,P0166,31,Non-binary,Yes,First reported,17,Moderate,Sleep Deprivation,Rapid Heartbeat; Nausea; Feeling of Fear; Shortness of Breath; Chest Tightness,Medium,8.3,High,High,Yes,2025-09-03
+REC0167,P0167,39,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,8.8,None,Moderate,Not Reported,2025-05-05
+REC0168,P0168,56,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.1,Low,Moderate,No,2025-07-14
+REC0169,P0169,52,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.1,High,Low,No,2025-08-29
+REC0170,P0170,31,Non-binary,Yes,Weekly,21,Mild,Sleep Deprivation,Dizziness; Sweating; Shortness of Breath,Medium,8.9,None,Moderate,Not Reported,2025-07-14
+REC0171,P0171,33,Prefer not to say,Yes,Monthly,15,Moderate,Social Situation,Feeling of Fear; Shortness of Breath; Chest Tightness,Medium,7.9,High,High,Yes,2025-11-25
+REC0172,P0172,51,Female,No,None reported,0,Not Applicable,None reported,None reported,High,5.4,None,High,No,2025-01-04
+REC0173,P0173,26,Male,Yes,Weekly,44,Moderate,Unknown,Rapid Heartbeat; Feeling of Fear; Chest Tightness; Trembling; Dizziness,Low,7.3,High,Moderate,Yes,2025-01-07
+REC0174,P0174,51,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.5,Moderate,Low,No,2025-12-12
+REC0175,P0175,29,Female,Yes,Weekly,28,Moderate,Caffeine,Dizziness; Sweating; Trembling,High,4.8,Moderate,High,Not Reported,2025-02-11
+REC0176,P0176,59,Female,Yes,First reported,15,Moderate,Caffeine,Trembling; Chest Tightness; Rapid Heartbeat; Nausea; Feeling of Fear,Low,6.7,High,Moderate,Yes,2025-04-28
+REC0177,P0177,62,Prefer not to say,Yes,First reported,25,Mild,Social Situation,Nausea; Rapid Heartbeat; Sweating,Medium,8.6,Moderate,High,Not Reported,2025-03-25
+REC0178,P0178,33,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,High,4.9,Moderate,Moderate,Not Reported,2025-12-19
+REC0179,P0179,23,Non-binary,Yes,First reported,25,Moderate,Unknown,Feeling of Fear; Dizziness; Shortness of Breath; Sweating,Low,4.5,Moderate,Moderate,No,2025-10-11
+REC0180,P0180,45,Male,Yes,First reported,9,Severe,Sleep Deprivation,Nausea; Trembling; Feeling of Fear,High,6.8,High,Low,Not Reported,2025-03-20
+REC0181,P0181,42,Non-binary,Yes,Weekly,16,Mild,Caffeine,Shortness of Breath; Rapid Heartbeat; Nausea; Sweating; Trembling,Medium,9.4,High,Moderate,Not Reported,2025-11-02
+REC0182,P0182,38,Prefer not to say,Yes,Occasional,20,Severe,Unknown,Sweating; Shortness of Breath; Feeling of Fear; Trembling; Chest Tightness,Low,8.5,High,Moderate,Yes,2025-09-10
+REC0183,P0183,22,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.5,None,Moderate,No,2025-11-17
+REC0184,P0184,56,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.5,Low,Moderate,Not Reported,2025-06-20
+REC0185,P0185,42,Non-binary,Yes,Monthly,35,Moderate,Social Situation,Trembling; Sweating; Feeling of Fear; Dizziness; Shortness of Breath,Medium,4.6,Low,Moderate,No,2025-06-16
+REC0186,P0186,35,Prefer not to say,Yes,First reported,40,Moderate,Unknown,Dizziness; Feeling of Fear; Sweating; Rapid Heartbeat; Nausea,Medium,7.8,Low,Moderate,No,2025-12-11
+REC0187,P0187,26,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Low,5.7,High,Low,Not Reported,2025-09-03
+REC0188,P0188,43,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.1,Moderate,Moderate,Not Reported,2025-11-01
+REC0189,P0189,23,Female,Yes,Weekly,26,Moderate,Work/Study,Shortness of Breath; Sweating,High,5.1,None,Moderate,Not Reported,2025-04-24
+REC0190,P0190,65,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.8,High,Moderate,Not Reported,2025-12-20
+REC0191,P0191,27,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,4.7,None,Low,No,2025-03-14
+REC0192,P0192,37,Non-binary,Yes,Monthly,33,Mild,Work/Study,Rapid Heartbeat; Nausea; Trembling; Feeling of Fear,Medium,6.9,Low,Moderate,No,2025-01-12
+REC0193,P0193,59,Female,Yes,Weekly,32,Moderate,Social Situation,Sweating; Shortness of Breath; Trembling; Dizziness; Chest Tightness,High,7.7,Low,Moderate,Not Reported,2025-01-15
+REC0194,P0194,57,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,10.0,High,Moderate,No,2025-04-16
+REC0195,P0195,63,Female,Yes,Monthly,36,Mild,Crowded Place,Nausea; Chest Tightness; Rapid Heartbeat; Sweating; Feeling of Fear,Medium,7.3,Moderate,Moderate,Not Reported,2025-08-23
+REC0196,P0196,29,Non-binary,Yes,Occasional,12,Mild,Sleep Deprivation,Nausea; Dizziness; Chest Tightness,High,4.3,None,Moderate,Not Reported,2025-03-12
+REC0197,P0197,42,Prefer not to say,Yes,Weekly,25,Mild,Crowded Place,Trembling; Rapid Heartbeat,Low,5.5,Low,Moderate,Yes,2025-09-06
+REC0198,P0198,30,Prefer not to say,Yes,Weekly,33,Moderate,Social Situation,Rapid Heartbeat; Nausea,High,4.3,High,Moderate,No,2025-04-23
+REC0199,P0199,20,Non-binary,Yes,Monthly,39,Mild,Crowded Place,Feeling of Fear; Chest Tightness,Low,6.3,High,Moderate,No,2025-04-22
+REC0200,P0200,24,Male,Yes,First reported,33,Severe,Other,Dizziness; Nausea; Trembling,Medium,9.0,None,Moderate,Not Reported,2025-10-29
+REC0201,P0201,40,Prefer not to say,Yes,Occasional,43,Moderate,Sleep Deprivation,Chest Tightness; Feeling of Fear; Sweating; Nausea,Low,7.4,Low,High,Yes,2025-12-14
+REC0202,P0202,26,Prefer not to say,Yes,Occasional,20,Severe,Unknown,Dizziness; Nausea; Trembling; Feeling of Fear,High,6.5,Moderate,High,Yes,2025-09-08
+REC0203,P0203,54,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.4,None,Moderate,No,2025-12-22
+REC0204,P0204,47,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.2,None,High,Not Reported,2025-02-17
+REC0205,P0205,47,Non-binary,Yes,Monthly,23,Moderate,Crowded Place,Feeling of Fear; Nausea; Sweating,High,6.2,High,High,Yes,2025-12-16
+REC0206,P0206,20,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.5,High,Low,No,2025-03-22
+REC0207,P0207,47,Female,Yes,First reported,22,Severe,Unknown,Chest Tightness; Rapid Heartbeat; Sweating; Shortness of Breath,High,3.0,Low,High,No,2025-01-27
+REC0208,P0208,58,Non-binary,Yes,Weekly,18,Mild,Work/Study,Dizziness; Chest Tightness; Trembling,High,7.7,Low,Moderate,Yes,2025-08-16
+REC0209,P0209,18,Non-binary,Yes,First reported,11,Mild,Sleep Deprivation,Chest Tightness; Shortness of Breath; Dizziness; Nausea,High,7.2,Low,Moderate,Not Reported,2025-11-25
+REC0210,P0210,27,Female,Yes,Occasional,18,Moderate,Caffeine,Dizziness; Rapid Heartbeat; Nausea; Shortness of Breath; Trembling,Medium,6.7,None,Moderate,Not Reported,2025-10-29
+REC0211,P0211,42,Non-binary,Yes,Monthly,43,Moderate,Other,Chest Tightness; Shortness of Breath,High,5.5,Moderate,Moderate,Not Reported,2025-09-23
+REC0212,P0212,50,Male,No,None reported,0,Not Applicable,None reported,None reported,High,6.5,Moderate,Moderate,No,2025-05-03
+REC0213,P0213,42,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,6.5,None,High,No,2025-03-09
+REC0214,P0214,54,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.4,Low,High,Yes,2025-02-07
+REC0215,P0215,55,Female,Yes,Weekly,31,Moderate,Unknown,Shortness of Breath; Trembling; Chest Tightness; Nausea; Feeling of Fear,Low,7.4,High,Moderate,Yes,2025-05-23
+REC0216,P0216,37,Female,Yes,First reported,42,Moderate,Sleep Deprivation,Dizziness; Rapid Heartbeat; Shortness of Breath; Nausea; Feeling of Fear,Medium,9.7,Low,High,No,2025-03-01
+REC0217,P0217,57,Female,Yes,Monthly,36,Mild,Crowded Place,Sweating; Feeling of Fear; Shortness of Breath; Nausea,Medium,6.7,None,Low,Yes,2025-03-02
+REC0218,P0218,39,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,4.7,None,Low,Yes,2025-11-18
+REC0219,P0219,49,Prefer not to say,Yes,First reported,41,Mild,Social Situation,Rapid Heartbeat; Nausea,Medium,9.2,Low,Moderate,Yes,2025-01-07
+REC0220,P0220,20,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.7,Low,Low,Not Reported,2025-01-19
+REC0221,P0221,63,Prefer not to say,Yes,First reported,37,Moderate,Social Situation,Rapid Heartbeat; Dizziness; Feeling of Fear,Low,6.8,Moderate,Low,No,2025-08-27
+REC0222,P0222,37,Non-binary,Yes,Occasional,24,Moderate,Caffeine,Feeling of Fear; Nausea; Shortness of Breath; Chest Tightness,Low,9.7,High,Low,Yes,2025-05-06
+REC0223,P0223,18,Prefer not to say,Yes,First reported,24,Moderate,Social Situation,Nausea; Dizziness; Rapid Heartbeat,Low,5.0,None,High,Not Reported,2025-03-14
+REC0224,P0224,35,Female,Yes,Weekly,28,Moderate,Unknown,Shortness of Breath; Chest Tightness,Low,6.3,Low,High,Not Reported,2025-03-10
+REC0225,P0225,43,Female,Yes,Monthly,30,Moderate,Sleep Deprivation,Chest Tightness; Shortness of Breath; Rapid Heartbeat; Nausea; Feeling of Fear,Medium,8.6,Low,Low,Yes,2025-10-27
+REC0226,P0226,27,Female,Yes,Weekly,18,Moderate,Sleep Deprivation,Chest Tightness; Nausea; Rapid Heartbeat; Trembling; Shortness of Breath,Low,7.5,High,Moderate,No,2025-12-18
+REC0227,P0227,63,Female,Yes,Monthly,24,Mild,Other,Rapid Heartbeat; Dizziness; Nausea,Low,7.3,Low,High,Not Reported,2025-10-12
+REC0228,P0228,53,Male,Yes,Occasional,19,Mild,Social Situation,Trembling; Feeling of Fear; Nausea; Rapid Heartbeat; Sweating,Low,6.2,None,High,Yes,2025-02-08
+REC0229,P0229,22,Male,No,None reported,0,Not Applicable,None reported,None reported,High,5.2,Moderate,Low,Yes,2025-01-26
+REC0230,P0230,54,Prefer not to say,Yes,Occasional,27,Moderate,Social Situation,Chest Tightness; Dizziness; Shortness of Breath; Rapid Heartbeat,High,6.0,High,Moderate,Not Reported,2025-11-11
+REC0231,P0231,57,Male,Yes,Occasional,17,Mild,Unknown,Nausea; Feeling of Fear,Medium,4.1,High,Low,No,2025-07-03
+REC0232,P0232,52,Prefer not to say,Yes,First reported,19,Moderate,Other,Rapid Heartbeat; Nausea; Dizziness; Chest Tightness,Medium,6.8,Moderate,Moderate,Not Reported,2025-07-03
+REC0233,P0233,32,Male,No,None reported,0,Not Applicable,None reported,None reported,Low,6.2,None,High,No,2025-10-22
+REC0234,P0234,40,Male,No,None reported,0,Not Applicable,None reported,None reported,Low,5.9,Moderate,High,Yes,2025-10-30
+REC0235,P0235,63,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,4.3,Low,High,Not Reported,2025-09-10
+REC0236,P0236,37,Male,Yes,First reported,35,Mild,Sleep Deprivation,Sweating; Feeling of Fear; Trembling,Medium,6.1,None,Low,No,2025-04-01
+REC0237,P0237,21,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,6.6,None,High,No,2025-02-07
+REC0238,P0238,63,Prefer not to say,Yes,Weekly,32,Mild,Unknown,Sweating; Trembling; Chest Tightness; Nausea,Medium,6.1,Moderate,Moderate,Yes,2025-07-02
+REC0239,P0239,60,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.7,Low,Moderate,No,2025-10-21
+REC0240,P0240,54,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,5.7,Moderate,High,Not Reported,2025-04-24
+REC0241,P0241,54,Female,Yes,Monthly,10,Moderate,Caffeine,Chest Tightness; Shortness of Breath,High,7.2,Low,Moderate,Not Reported,2025-05-08
+REC0242,P0242,22,Non-binary,Yes,Occasional,31,Moderate,Caffeine,Nausea; Sweating; Chest Tightness; Dizziness; Rapid Heartbeat,Medium,8.5,None,Moderate,Not Reported,2025-09-03
+REC0243,P0243,59,Male,Yes,Occasional,26,Mild,Caffeine,Shortness of Breath; Chest Tightness; Rapid Heartbeat,Low,9.0,Moderate,Low,Not Reported,2025-06-23
+REC0244,P0244,57,Prefer not to say,Yes,First reported,15,Severe,Work/Study,Dizziness; Shortness of Breath; Feeling of Fear; Chest Tightness,High,6.9,High,High,No,2025-10-04
+REC0245,P0245,60,Non-binary,Yes,Weekly,23,Moderate,Social Situation,Rapid Heartbeat; Shortness of Breath,Medium,7.9,High,Low,Not Reported,2025-03-29
+REC0246,P0246,36,Female,Yes,First reported,21,Moderate,Unknown,Sweating; Feeling of Fear; Dizziness; Nausea; Shortness of Breath,Medium,7.5,None,Moderate,Yes,2025-08-17
+REC0247,P0247,34,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.0,None,Low,Yes,2025-02-19
+REC0248,P0248,60,Non-binary,Yes,Weekly,29,Moderate,Crowded Place,Dizziness; Feeling of Fear; Sweating; Rapid Heartbeat; Nausea,High,6.8,High,High,Not Reported,2025-01-18
+REC0249,P0249,54,Male,No,None reported,0,Not Applicable,None reported,None reported,Low,6.8,Low,High,Yes,2025-03-06
+REC0250,P0250,45,Female,No,None reported,0,Not Applicable,None reported,None reported,High,5.0,High,Low,Not Reported,2025-03-17
+REC0251,P0251,34,Non-binary,Yes,Weekly,38,Severe,Other,Nausea; Rapid Heartbeat,High,6.2,High,Moderate,Yes,2025-08-01
+REC0252,P0252,27,Female,No,None reported,0,Not Applicable,None reported,None reported,High,5.6,None,High,No,2025-06-26
+REC0253,P0253,34,Prefer not to say,Yes,First reported,30,Moderate,Caffeine,Dizziness; Rapid Heartbeat; Trembling; Feeling of Fear,High,4.5,Low,Low,No,2025-05-18
+REC0254,P0254,19,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,5.2,Moderate,Moderate,Not Reported,2025-12-23
+REC0255,P0255,24,Male,Yes,Weekly,17,Moderate,Social Situation,Feeling of Fear; Nausea; Chest Tightness; Sweating; Rapid Heartbeat,Low,8.2,Moderate,Low,Yes,2025-09-21
+REC0256,P0256,22,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,5.6,High,Low,Yes,2025-10-19
+REC0257,P0257,29,Male,No,None reported,0,Not Applicable,None reported,None reported,High,5.9,None,Moderate,Yes,2025-12-27
+REC0258,P0258,35,Non-binary,Yes,Weekly,28,Mild,Crowded Place,Sweating; Nausea; Dizziness; Chest Tightness; Feeling of Fear,High,6.2,High,Moderate,Yes,2025-06-26
+REC0259,P0259,34,Female,Yes,Weekly,22,Moderate,Crowded Place,Rapid Heartbeat; Dizziness,Medium,6.2,Low,High,Not Reported,2025-03-09
+REC0260,P0260,29,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,7.3,Moderate,Moderate,No,2025-05-21
+REC0261,P0261,42,Non-binary,Yes,Monthly,28,Severe,Sleep Deprivation,Feeling of Fear; Rapid Heartbeat,Medium,7.0,High,Moderate,No,2025-06-22
+REC0262,P0262,58,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,High,6.9,Moderate,Moderate,No,2025-11-30
+REC0263,P0263,30,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.8,High,Moderate,Not Reported,2025-01-14
+REC0264,P0264,49,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.2,High,Moderate,Not Reported,2025-10-26
+REC0265,P0265,54,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.3,High,High,No,2025-09-17
+REC0266,P0266,28,Male,Yes,Monthly,16,Severe,Unknown,Dizziness; Sweating,Medium,4.9,High,Low,Not Reported,2025-04-25
+REC0267,P0267,37,Prefer not to say,Yes,First reported,45,Mild,Caffeine,Shortness of Breath; Nausea; Trembling,High,5.3,Moderate,Moderate,Not Reported,2025-07-15
+REC0268,P0268,37,Prefer not to say,Yes,Weekly,41,Moderate,Social Situation,Sweating; Nausea; Rapid Heartbeat; Dizziness,Low,7.7,Low,Low,Not Reported,2025-06-20
+REC0269,P0269,29,Non-binary,Yes,Occasional,10,Severe,Crowded Place,Nausea; Dizziness; Feeling of Fear; Trembling; Chest Tightness,Medium,7.8,Low,Moderate,Yes,2025-01-03
+REC0270,P0270,52,Male,No,None reported,0,Not Applicable,None reported,None reported,High,5.8,None,High,Yes,2025-09-29
+REC0271,P0271,19,Female,Yes,Occasional,24,Moderate,Work/Study,Chest Tightness; Sweating,Medium,6.8,Moderate,Moderate,Not Reported,2025-08-22
+REC0272,P0272,51,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,8.8,Low,Moderate,Yes,2025-07-03
+REC0273,P0273,28,Prefer not to say,Yes,First reported,28,Mild,Caffeine,Rapid Heartbeat; Chest Tightness; Feeling of Fear; Trembling,Low,7.4,Low,Moderate,Yes,2025-12-01
+REC0274,P0274,21,Female,Yes,First reported,18,Moderate,Sleep Deprivation,Shortness of Breath; Trembling; Chest Tightness; Sweating; Feeling of Fear,Medium,10.0,High,Low,Yes,2025-08-03
+REC0275,P0275,50,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,7.1,Low,High,No,2025-04-14
+REC0276,P0276,63,Prefer not to say,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.3,None,Moderate,No,2025-12-19
+REC0277,P0277,39,Male,Yes,Monthly,11,Moderate,Unknown,Feeling of Fear; Sweating; Nausea,Low,5.5,High,Low,Yes,2025-08-26
+REC0278,P0278,24,Male,No,None reported,0,Not Applicable,None reported,None reported,High,3.3,Moderate,Moderate,Not Reported,2025-08-07
+REC0279,P0279,25,Female,Yes,Monthly,33,Moderate,Unknown,Trembling; Nausea,High,5.9,Low,Moderate,Yes,2025-06-25
+REC0280,P0280,25,Prefer not to say,Yes,Occasional,31,Severe,Work/Study,Rapid Heartbeat; Nausea; Shortness of Breath,Medium,6.7,High,Low,No,2025-02-23
+REC0281,P0281,55,Prefer not to say,Yes,Weekly,13,Severe,Caffeine,Nausea; Dizziness,High,5.4,High,High,Yes,2025-01-24
+REC0282,P0282,34,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Low,6.1,Low,High,Not Reported,2025-06-23
+REC0283,P0283,51,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,6.6,High,Low,Yes,2025-11-10
+REC0284,P0284,18,Male,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.3,High,High,No,2025-02-08
+REC0285,P0285,38,Male,Yes,Weekly,41,Moderate,Work/Study,Feeling of Fear; Sweating; Rapid Heartbeat; Dizziness; Trembling,Medium,6.5,High,Moderate,No,2025-02-22
+REC0286,P0286,44,Female,No,None reported,0,Not Applicable,None reported,None reported,Medium,8.3,None,High,Not Reported,2025-11-13
+REC0287,P0287,37,Male,No,None reported,0,Not Applicable,None reported,None reported,High,4.7,None,High,Not Reported,2025-06-19
+REC0288,P0288,57,Prefer not to say,Yes,First reported,19,Severe,Sleep Deprivation,Chest Tightness; Feeling of Fear; Nausea; Sweating,High,6.1,Moderate,Moderate,Yes,2025-12-26
+REC0289,P0289,20,Male,Yes,Occasional,30,Mild,Caffeine,Trembling; Rapid Heartbeat; Dizziness,Medium,7.7,High,Low,Not Reported,2025-01-24
+REC0290,P0290,61,Female,Yes,First reported,36,Moderate,Crowded Place,Nausea; Feeling of Fear,High,3.9,High,Moderate,No,2025-10-27
+REC0291,P0291,50,Male,Yes,Weekly,37,Severe,Caffeine,Chest Tightness; Dizziness; Sweating,High,6.9,None,Moderate,No,2025-05-31
+REC0292,P0292,26,Male,Yes,Occasional,40,Moderate,Social Situation,Chest Tightness; Trembling; Sweating,Medium,8.9,Moderate,High,Yes,2025-12-11
+REC0293,P0293,63,Male,Yes,Monthly,31,Moderate,Other,Rapid Heartbeat; Chest Tightness; Feeling of Fear; Trembling; Dizziness,Medium,6.4,None,High,Yes,2025-03-16
+REC0294,P0294,60,Female,No,None reported,0,Not Applicable,None reported,None reported,Low,5.7,Low,High,Yes,2025-03-16
+REC0295,P0295,62,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Low,5.6,High,Low,Yes,2025-10-15
+REC0296,P0296,65,Prefer not to say,Yes,Monthly,31,Moderate,Crowded Place,Rapid Heartbeat; Trembling,Low,6.5,Moderate,Moderate,Yes,2025-05-09
+REC0297,P0297,57,Prefer not to say,Yes,Monthly,17,Moderate,Caffeine,Shortness of Breath; Feeling of Fear; Nausea,High,7.5,Moderate,High,Yes,2025-09-21
+REC0298,P0298,42,Female,Yes,Weekly,26,Mild,Unknown,Rapid Heartbeat; Shortness of Breath; Sweating,Medium,5.7,Moderate,Low,Yes,2025-11-02
+REC0299,P0299,58,Non-binary,No,None reported,0,Not Applicable,None reported,None reported,Medium,5.7,Moderate,Moderate,Yes,2025-09-24
+REC0300,P0300,50,Male,Yes,Monthly,26,Mild,Sleep Deprivation,Dizziness; Nausea; Chest Tightness; Trembling,Medium,6.3,High,Low,Not Reported,2025-09-01
